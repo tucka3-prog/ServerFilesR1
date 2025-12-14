@@ -1,0 +1,111 @@
+//############################################################
+//# -- INTERNATIONAL GAMING CENTER NETWORK
+//# -- www.igcn.mu
+// (C) IGC-Network (R)
+//# ---------------------------------------------------------
+//# -- File is a part of IGCN Group MuOnline Server files.
+//############################################################
+
+0
+//	Type	DropProb	SkillProb	LuckPorb	OptProb	ExcProb
+	4	190000	1000000	500000	1000000	1000000
+	5	30000	1000000	500000	1000000	0
+	6	100000	0	350000	1000000	0
+	8	250000	0	500000	1000000	1000000
+	9	30000	1000000	500000	1000000	1000000
+	10	400000	0	1000000	0	1000000
+end
+
+1
+//	Type	Value
+	0	500000	// +0 Opt
+	1	300000	// +4 Opt
+	2	150000	// +8 Opt
+	3	50000	// +12 Opt
+	4	0	// +16 Opt
+	5	0	// +20 Opt
+	6	0	// +24 Opt
+	7	0	// +28 Opt
+end
+
+2
+//	Type	Value
+	0	250000	// 1st Opt
+	1	150000	// 2nd Opt
+	2	150000	// 3rd Opt
+	3	150000	// 4th Opt
+	4	150000	// 5th Opt
+	5	150000	// 6th Opt
+end
+
+4
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	0	24	0	0	1	1	1	1	// Daybreak
+	4	22	0	0	1	1	1	1	// Albatross Bow
+	5	13	0	0	1	1	1	1	// Platina Staff
+	2	12	0	0	1	1	1	1	// Great Lord Scepter
+	0	21	0	0	1	1	1	1	// Dark Reign Blade
+	0	34	0	0	1	1	1	1	// Piercing Blade Glove
+	5	18	0	0	1	1	1	1	// Demonic Stick
+end
+
+5
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	13	53	0	0	1	1	1	2	// Condor Feather
+end
+
+6
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	12	140	0	0	1	1	1	2	// Kris
+end
+
+8
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	7	21	0	0	0	1	1	1	// Great Dragon Helm
+	8	21	0	0	0	1	1	1	// Great Dragon Armor
+	9	21	0	0	0	1	1	1	// Great Dragon Pants
+	11	21	0	0	0	1	1	1	// Great Dragon Boots
+	10	21	0	0	0	1	1	1	// Great Dragon Gloves
+	7	24	0	0	0	1	1	1	// Red Spirit Helm
+	8	24	0	0	0	1	1	1	// Red Spirit Armor
+	9	24	0	0	0	1	1	1	// Red Spirit Pants
+	10	24	0	0	0	1	1	1	// Red Spirit Gloves
+	11	24	0	0	0	1	1	1	// Red Spirit Boots
+	7	28	0	0	0	1	1	1	// Dark Master Mask
+	8	28	0	0	0	1	1	1	// Dark Master Armor
+	9	28	0	0	0	1	1	1	// Dark Master Pants
+	10	28	0	0	0	1	1	1	// Dark Master Gloves
+	11	28	0	0	0	1	1	1	// Dark Master Boots
+	7	22	0	0	0	1	1	1	// Dark Soul Helm
+	8	22	0	0	0	1	1	1	// Dark Soul Armor
+	9	22	0	0	0	1	1	1	// Dark Soul Pants
+	10	22	0	0	0	1	1	1	// Dark Soul Gloves
+	11	22	0	0	0	1	1	1	// Dark Soul Boots
+	7	61	0	0	0	1	1	1	// Piercing Groove Helm
+	8	61	0	0	0	1	1	1	// Piercing Groove Armor
+	9	61	0	0	0	1	1	1	// Piercing Groove Pants
+	11	61	0	0	0	1	1	1	// Piercing Groove Boots
+	7	42	0	0	0	1	1	1	// Demonic Helm
+	8	42	0	0	0	1	1	1	// Demonic Armor
+	9	42	0	0	0	1	1	1	// Demonic Pants
+	10	42	0	0	0	1	1	1	// Demonic Gloves
+	11	42	0	0	0	1	1	1	// Demonic Boots
+	8	23	0	0	0	1	1	1	// Hurricane Armor
+	9	23	0	0	0	1	1	1	// Hurricane Pants
+	10	23	0	0	0	1	1	1	// Hurricane Gloves
+	11	23	0	0	0	1	1	1	// Hurricane Boots
+end
+
+9
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	0	19	0	0	1	1	1	1	// Divine Sword of Archangel
+	2	13	0	0	1	1	1	1	// Divine Scepter of Archangel
+	4	18	0	0	1	1	1	1	// Divine Crossbow of Archangel
+	5	10	0	0	1	1	1	1	// Divine Staff of Archangel
+	5	36	0	0	1	1	1	1	// Divine Stick of the Archangel
+end
+
+10
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	14	34	0	0	0	0	0	0	// Blue Chocolate Box
+end

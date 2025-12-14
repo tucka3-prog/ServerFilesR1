@@ -1,0 +1,14 @@
+[v1.5.1.0]
+	-> [MOD] allow custom FW rule suffix name (see config.ini)
+
+[v1.5.0.2]
+	-> [FIX] Account registration not working when using SHA256 encryption type
+
+[v1.5.0.1]
+	-> [FIX] Application fails to open with "Critical Error" in some cases
+	-> [MOD] Networking improvements
+
+[v1.5.0.0]
+	*Compatible with launcher version 1.11.0.0 or newer (older versions are partially compatible - you must update using launcher self update or shipping new version to players directly)
+	-> [FIX] *Security fixes and improvements
+	-> [MOD] Player HardwareID block is no longer supported. You can use regular HWID ban (in database) to block accounts.

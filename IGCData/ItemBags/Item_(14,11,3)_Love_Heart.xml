@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS 
+-->
+<ItemBag>
+	<BagConfig Name="Item_Love_Heart" ItemRate="10000" SetItemRate="0" MoneyDrop="5000" BagUseRate="10000" BagUseEffect="0" IsPentagramForBeginnersDrop="0" MasterySetItemInclude="0" />
+	<AddCoin Enable="0" CoinType="0" CoinValue="0" />
+	<SummonBook Enable="0" DropRate="0" ItemCat="14" ItemIndex="217" />
+	<DropAllow Wizard="1" DW="1" Knight="1" DK="1" FairyElf="1" ELF="1" MagicGladiator="1" MG="1" DarkLord="1" DL="1" Summoner="1" SU="1" RageFighter="1" RF="1" PlayerMinLevel="1" PlayerMaxLevel="MAX" MapNumber="-1">
+		<Drop Rate="500" Count="1">
+			<!--Jewel of Bless-->
+			<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Soul-->
+			<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Chaos-->
+			<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Jewel of Creation-->
+			<Item Cat="14" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+		<Drop Rate="9500" Count="1">
+			<!--Brass Helm-->
+			<Item Cat="7" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Brass Armor-->
+			<Item Cat="8" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Brass Pants-->
+			<Item Cat="9" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Brass Gloves-->
+			<Item Cat="10" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Brass Boots-->
+			<Item Cat="11" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Plate Helm-->
+			<Item Cat="7" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Plate Armor-->
+			<Item Cat="8" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Plate Gloves-->
+			<Item Cat="10" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Plate Boots-->
+			<Item Cat="11" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Plate Gloves-->
+			<Item Cat="10" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sphinx Mask-->
+			<Item Cat="7" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sphinx Armor-->
+			<Item Cat="8" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sphinx Pants-->
+			<Item Cat="9" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sphinx Gloves-->
+			<Item Cat="10" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sphinx Boots-->
+			<Item Cat="11" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spirit Helm-->
+			<Item Cat="7" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spirit Armor-->
+			<Item Cat="8" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spirit Pants-->
+			<Item Cat="9" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spirit Gloves-->
+			<Item Cat="10" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spirit Boots-->
+			<Item Cat="11" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Light Plate Mask-->
+			<Item Cat="7" Index="25" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Light Plate Armor-->
+			<Item Cat="8" Index="25" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Light Plate Pants-->
+			<Item Cat="9" Index="25" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Light Plate Gloves-->
+			<Item Cat="10" Index="25" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Light Plate Boots-->
+			<Item Cat="11" Index="25" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sacred Fire Helm-->
+			<Item Cat="7" Index="59" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sacred Fire Armor-->
+			<Item Cat="8" Index="59" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sacred Fire Pants-->
+			<Item Cat="9" Index="59" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Sacred Fire Boots-->
+			<Item Cat="11" Index="59" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Helm-->
+			<Item Cat="7" Index="40" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Armor-->
+			<Item Cat="8" Index="40" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Pants-->
+			<Item Cat="9" Index="40" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Gloves-->
+			<Item Cat="10" Index="40" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Boots-->
+			<Item Cat="11" Index="40" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Heliacal Sword-->
+			<Item Cat="0" Index="12" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Double Blade-->
+			<Item Cat="0" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Lighting Sword-->
+			<Item Cat="0" Index="14" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Crescent Axe-->
+			<Item Cat="1" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Master Scepter-->
+			<Item Cat="2" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Crystal Sword-->
+			<Item Cat="2" Index="5" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bill of Balrog-->
+			<Item Cat="3" Index="9" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Silver Bow-->
+			<Item Cat="4" Index="5" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bluewing Crossbow-->
+			<Item Cat="4" Index="13" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Aquagold Crossbow-->
+			<Item Cat="4" Index="14" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Legendary Staff-->
+			<Item Cat="5" Index="5" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Legendary Staff-->
+			<Item Cat="5" Index="5" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Staff of Resurrection-->
+			<Item Cat="5" Index="6" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Spiked Shield-->
+			<Item Cat="6" Index="7" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Tower Shield-->
+			<Item Cat="6" Index="8" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Bronze Shield-->
+			<Item Cat="6" Index="12" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+			<!--Red Wing Stick-->
+			<Item Cat="5" Index="16" ItemMinLevel="4" ItemMaxLevel="8" Skill="-1" Luck="-1" Option="2" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" />
+		</Drop>
+	</DropAllow>
+</ItemBag>

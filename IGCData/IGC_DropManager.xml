@@ -1,0 +1,1299 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+<DropManager DropUseRate="1000000">
+	<!--Death Gorgon-->
+	<Monster Index="35" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="1" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Water-->
+		<Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ice Queen-->
+	<Monster Index="25" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="2" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Ice-->
+		<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Water-->
+		<Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Metal Balrog-->
+	<Monster Index="67" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="4" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Ice-->
+		<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Phoenix of Darkness-->
+	<Monster Index="77" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="10" ItemRate="10000" ItemCount="3" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Ice-->
+		<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hydra-->
+	<Monster Index="49" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="7" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Wind-->
+		<Item Cat="13" Index="23" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Ice-->
+		<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Water-->
+		<Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Zaikan-->
+	<Monster Index="59" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="8" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Ice-->
+		<Item Cat="13" Index="25" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hell Maine-->
+	<Monster Index="309" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="33" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Water-->
+		<Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Beam Knight-->
+	<Monster Index="63" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="8" ItemRate="10000" ItemCount="1" CoinReward="1" CoinType="0" CoinValue="10" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Chaos-->
+		<Item Cat="12" Index="15" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="2400" />
+		<!--Ring of Fire-->
+		<Item Cat="13" Index="21" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Ring of Earth-->
+		<Item Cat="13" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Water-->
+		<Item Cat="13" Index="27" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Pendant of Wind-->
+		<Item Cat="13" Index="26" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="-1" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Poison Bull Fighter-->
+	<Monster Index="8" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Thunder Lich-->
+	<Monster Index="9" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dark Knight-->
+	<Monster Index="10" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ghost-->
+	<Monster Index="11" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Larva-->
+	<Monster Index="12" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hell Spider-->
+	<Monster Index="13" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Skeleton-->
+	<Monster Index="14" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Skeleton Archer-->
+	<Monster Index="15" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chief Skeleton Warrior-->
+	<Monster Index="16" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cyclops-->
+	<Monster Index="17" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gorgon-->
+	<Monster Index="18" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Yeti-->
+	<Monster Index="19" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Elite Yeti-->
+	<Monster Index="20" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Assassin-->
+	<Monster Index="21" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ice Monster-->
+	<Monster Index="22" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hommerd-->
+	<Monster Index="23" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Worm-->
+	<Monster Index="24" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Goblin-->
+	<Monster Index="26" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chain Scorpion-->
+	<Monster Index="27" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Beetle Monster-->
+	<Monster Index="28" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hunter-->
+	<Monster Index="29" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Forest Monster-->
+	<Monster Index="30" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Agon-->
+	<Monster Index="31" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Stone Golem-->
+	<Monster Index="32" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Elite Goblin-->
+	<Monster Index="33" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cursed Wizard-->
+	<Monster Index="34" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Shadow-->
+	<Monster Index="36" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Devil-->
+	<Monster Index="37" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Balrog-->
+	<Monster Index="38" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Poison Shadow-->
+	<Monster Index="39" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Knight-->
+	<Monster Index="40" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Cow-->
+	<Monster Index="41" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Golden Budge Dragon-->
+	<Monster Index="43" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bahamut-->
+	<Monster Index="45" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Vepar-->
+	<Monster Index="46" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Valkyrie-->
+	<Monster Index="47" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Lizard King-->
+	<Monster Index="48" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Sea Worm-->
+	<Monster Index="50" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Great Bahamut-->
+	<Monster Index="51" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Silver Valkyrie-->
+	<Monster Index="52" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Golden Titan-->
+	<Monster Index="53" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Golden Soldier-->
+	<Monster Index="54" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Bone-->
+	<Monster Index="56" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Iron Wheel-->
+	<Monster Index="57" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Tantalus-->
+	<Monster Index="58" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Wolf-->
+	<Monster Index="60" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Beam Knight-->
+	<Monster Index="61" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Mutant-->
+	<Monster Index="62" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ogre Archer-->
+	<Monster Index="64" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Elite Ogre-->
+	<Monster Index="65" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cursed King-->
+	<Monster Index="66" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Molt-->
+	<Monster Index="68" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Alquamos-->
+	<Monster Index="69" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Queen Rainier-->
+	<Monster Index="70" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Loch's Feather-->
+		<Item Cat="13" Index="14" ItemMinLevel="0" ItemMaxLevel="1" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10" />
+	</Monster>
+	<!--Mega Crust-->
+	<Monster Index="71" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Phantom Knight-->
+	<Monster Index="72" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Loch's Feather-->
+		<Item Cat="13" Index="14" ItemMinLevel="0" ItemMaxLevel="1" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10" />
+	</Monster>
+	<!--Drakan-->
+	<Monster Index="73" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Loch's Feather-->
+		<Item Cat="13" Index="14" ItemMinLevel="0" ItemMaxLevel="1" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10" />
+	</Monster>
+	<!--Alpha Crust-->
+	<Monster Index="74" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Loch's Feather-->
+		<Item Cat="13" Index="14" ItemMinLevel="0" ItemMaxLevel="1" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10" />
+	</Monster>
+	<!--Great Drakan-->
+	<Monster Index="75" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+		<!--Loch's Feather-->
+		<Item Cat="13" Index="14" ItemMinLevel="0" ItemMaxLevel="1" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10" />
+	</Monster>
+	<!--Death Angel2-->
+	<Monster Index="174" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 2-->
+	<Monster Index="175" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 2-->
+	<Monster Index="176" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis2-->
+	<Monster Index="177" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 2-->
+	<Monster Index="178" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron 2-->
+	<Monster Index="179" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Schriker 2-->
+	<Monster Index="180" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Ange l3-->
+	<Monster Index="182" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 3-->
+	<Monster Index="183" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 3-->
+	<Monster Index="184" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis 3-->
+	<Monster Index="185" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 3-->
+	<Monster Index="186" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron 3-->
+	<Monster Index="187" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Schriker 3-->
+	<Monster Index="188" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Angel 4-->
+	<Monster Index="190" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 4-->
+	<Monster Index="191" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 4-->
+	<Monster Index="192" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis 4-->
+	<Monster Index="193" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 4-->
+	<Monster Index="194" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron4-->
+	<Monster Index="195" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Schriker4-->
+	<Monster Index="196" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Angel 5-->
+	<Monster Index="260" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 5-->
+	<Monster Index="261" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 5-->
+	<Monster Index="262" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis 5-->
+	<Monster Index="263" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 5-->
+	<Monster Index="264" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron 5-->
+	<Monster Index="265" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Schriker 5-->
+	<Monster Index="266" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Illusion of Kundun 5-->
+	<Monster Index="267" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Angel 6-->
+	<Monster Index="268" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 6-->
+	<Monster Index="269" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 6-->
+	<Monster Index="270" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis 6-->
+	<Monster Index="271" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 6-->
+	<Monster Index="272" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron 6-->
+	<Monster Index="273" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Schriker 6-->
+	<Monster Index="274" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Castle Gate1-->
+	<Monster Index="277" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Spearman-->
+	<Monster Index="287" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Lizard Warrior-->
+	<Monster Index="290" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Fire Golem-->
+	<Monster Index="291" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Queen Bee-->
+	<Monster Index="292" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Poison Golem-->
+	<Monster Index="293" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ax Warrior-->
+	<Monster Index="294" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hero Mutant-->
+	<Monster Index="300" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Omega Wing-->
+	<Monster Index="301" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Axl Hero-->
+	<Monster Index="302" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gigas Golem-->
+	<Monster Index="303" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Witch Queen-->
+	<Monster Index="304" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blue Golem-->
+	<Monster Index="305" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Rider-->
+	<Monster Index="306" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Forest Orc-->
+	<Monster Index="307" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Tree-->
+	<Monster Index="308" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hammer Scout-->
+	<Monster Index="310" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Lance Scout-->
+	<Monster Index="311" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bow Scout-->
+	<Monster Index="312" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Werewolf-->
+	<Monster Index="313" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Scout (Hero)-->
+	<Monster Index="314" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Werewolf (Hero)-->
+	<Monster Index="315" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Aegis7-->
+	<Monster Index="331" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Rogue Centurion 7-->
+	<Monster Index="332" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blood Soldier 7-->
+	<Monster Index="333" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Angel 7-->
+	<Monster Index="334" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Necron7-->
+	<Monster Index="335" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Centurion 7-->
+	<Monster Index="336" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Berserker-->
+	<Monster Index="350" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Splinter Wolf-->
+	<Monster Index="351" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Iron Rider-->
+	<Monster Index="352" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Satyros-->
+	<Monster Index="353" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blade Hunter-->
+	<Monster Index="354" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Kentauros-->
+	<Monster Index="355" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gigantis-->
+	<Monster Index="356" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Genocider-->
+	<Monster Index="357" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Persona-->
+	<Monster Index="358" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Twin Tale-->
+	<Monster Index="359" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dreadfear-->
+	<Monster Index="360" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Balram (Trainee Soldier)-->
+	<Monster Index="409" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Death Spirit (Trainee Soldier)-->
+	<Monster Index="410" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Soram (Trainee Soldier)-->
+	<Monster Index="411" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dark Elf (Trainee Soldier)-->
+	<Monster Index="412" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Strange Rabbit-->
+	<Monster Index="418" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hideous Rabbit-->
+	<Monster Index="419" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Werewolf-->
+	<Monster Index="420" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Polluted Butterfly-->
+	<Monster Index="421" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cursed Lich-->
+	<Monster Index="422" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Totem Golem-->
+	<Monster Index="423" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Grizzly-->
+	<Monster Index="424" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="6" ItemMaxLevel="6" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Captain Grizzly-->
+	<Monster Index="425" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chaos Castle 7-->
+	<Monster Index="426" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chaos Castle 7-->
+	<Monster Index="427" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chief Skeleton Warrior 8-->
+	<Monster Index="428" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Chief Skeleton Archer 8-->
+	<Monster Index="429" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dark Skull Soldier 8-->
+	<Monster Index="430" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Giant Ogre 8-->
+	<Monster Index="431" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Red Skeleton Knight 8-->
+	<Monster Index="432" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Magic Skeleton 8-->
+	<Monster Index="433" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gigantis-->
+	<Monster Index="434" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Berserker-->
+	<Monster Index="435" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Balram (Trainee Soldier)-->
+	<Monster Index="436" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Soram (Trainee Soldier)-->
+	<Monster Index="437" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Persona-->
+	<Monster Index="438" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dreadfear-->
+	<Monster Index="439" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Sapi-Unus-->
+	<Monster Index="441" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Sapi-Duo-->
+	<Monster Index="442" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Sapi-Tres-->
+	<Monster Index="443" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Shadow Pawn-->
+	<Monster Index="444" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Shadow Knight-->
+	<Monster Index="445" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Shadow Look-->
+	<Monster Index="446" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Thunder Napin-->
+	<Monster Index="447" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ghost Napin-->
+	<Monster Index="448" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blaze Napin-->
+	<Monster Index="449" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ice Walker-->
+	<Monster Index="454" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Giant Mammoth-->
+	<Monster Index="455" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ice Giant-->
+	<Monster Index="456" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cursed Goblin-->
+	<Monster Index="466" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="3" ItemMaxLevel="3" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Snowman-->
+	<Monster Index="467" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dasher-->
+	<Monster Index="468" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Kermit-->
+	<Monster Index="469" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Dancer-->
+	<Monster Index="470" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cupid-->
+	<Monster Index="471" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Prancer-->
+	<Monster Index="472" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Donner-->
+	<Monster Index="473" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Vixen-->
+	<Monster Index="474" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Blitzen-->
+	<Monster Index="475" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Transformed Snowman-->
+	<Monster Index="477" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Delgado-->
+	<Monster Index="478" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Doorkeeper Titus-->
+	<Monster Index="479" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Zombie Fighter-->
+	<Monster Index="480" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="2" ItemMaxLevel="2" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Zombie Fighter-->
+	<Monster Index="481" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Resurrected Gladiator-->
+	<Monster Index="482" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Resurrected Gladiator-->
+	<Monster Index="483" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ash Slaughterer-->
+	<Monster Index="484" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ash Slaughterer-->
+	<Monster Index="485" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Assassin-->
+	<Monster Index="486" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cruel Blood Assassin-->
+	<Monster Index="487" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Cruel Blood Assassin-->
+	<Monster Index="488" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Burning Lava Giant-->
+	<Monster Index="489" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ruthless Lava Giant-->
+	<Monster Index="490" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ruthless Lava Giant-->
+	<Monster Index="491" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Ice Walker-->
+	<Monster Index="531" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Larva-->
+	<Monster Index="532" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Orc-->
+	<Monster Index="549" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Death Rider-->
+	<Monster Index="550" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Golem-->
+	<Monster Index="551" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bloody Witch Queen-->
+	<Monster Index="552" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Berserker Warrior-->
+	<Monster Index="553" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Kentauros Warrior-->
+	<Monster Index="554" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gigantis Warrior-->
+	<Monster Index="555" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Genocider Warrior-->
+	<Monster Index="556" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Venomous Chain Scorpion-->
+	<Monster Index="569" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bone Scorpion-->
+	<Monster Index="570" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Orcus-->
+	<Monster Index="571" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Gollock-->
+	<Monster Index="572" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Crypta-->
+	<Monster Index="573" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Crypos-->
+	<Monster Index="574" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Condra-->
+	<Monster Index="575" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Narcondra-->
+	<Monster Index="576" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="7" ItemMaxLevel="7" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Bull Fighter-->
+	<Monster Index="0" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Spider-->
+	<Monster Index="3" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Budge Dragon-->
+	<Monster Index="2" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Lich-->
+	<Monster Index="6" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Hound-->
+	<Monster Index="1" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Elite Bull Fighter-->
+	<Monster Index="4" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Giant-->
+	<Monster Index="7" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="100" ItemCount="1" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Box of Luck-->
+		<Item Cat="14" Index="11" ItemMinLevel="5" ItemMaxLevel="5" Durability="-1" Skill="0" Luck="0" Option="0" Exc="0" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="100" />
+	</Monster>
+	<!--Red Dragon-->
+	<Monster Index="42" MonsterMinLevel="-1" MonsterMaxLevel="-1" MapNumber="-1" ItemRate="10000" ItemCount="2" CoinReward="0" CoinType="0" CoinValue="0" PlayerMinLevel="0" PlayerMaxLevel="MAX">
+		<!--Jewel of Bless-->
+		<Item Cat="14" Index="13" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10000" />
+		<!--Jewel of Soul-->
+		<Item Cat="14" Index="14" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10000" />
+		<!--Jewel of Life-->
+		<Item Cat="14" Index="16" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10000" />
+		<!--Jewel of Creation-->
+		<Item Cat="14" Index="22" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10000" />
+		<!--Jewel of Harmony-->
+		<Item Cat="14" Index="42" ItemMinLevel="0" ItemMaxLevel="0" Durability="-1" Skill="0" Luck="0" Option="0" Exc="-1" SetItem="0" SocketCount="0" ElementalItem="0" DropRate="10000" />
+	</Monster>
+</DropManager>

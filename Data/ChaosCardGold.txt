@@ -1,0 +1,119 @@
+//############################################################
+//# -- INTERNATIONAL GAMING CENTER NETWORK
+//# -- www.igcn.mu
+// (C) IGC-Network (R)
+//# ---------------------------------------------------------
+//# -- File is a part of IGCN Group MuOnline Server files.
+//############################################################
+
+0
+//	Type	DropProb	SkillProb	LuckPorb	OptProb	ExcProb
+	14	400000	0	0	0	0
+	15	150000	1000000	500000	1000000	1000000
+	16	270000	0	500000	1000000	1000000
+	17	30000	0	500000	1000000	500000
+	18	150000	0	0	1000000	1000000
+end
+
+1
+//	Type	Value
+	0	500000	// +0 Opt
+	1	300000	// +4 Opt
+	2	150000	// +8 Opt
+	3	50000	// +12 Opt
+	4	0	// +16 Opt
+	5	0	// +20 Opt
+	6	0	// +24 Opt
+	7	0	// +28 Opt
+end
+
+2
+//	Type	Value
+	0	250000	// 1st Opt
+	1	150000	// 2nd Opt
+	2	150000	// 3rd Opt
+	3	150000	// 4th Opt
+	4	150000	// 5th Opt
+	5	150000	// 6th Opt
+end
+
+14
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	12	137	0	0	0	0	0	0	// Kris
+	12	141	0	0	0	0	0	0	// Kris
+	12	142	0	0	0	0	0	0	// Kris
+	12	143	0	0	0	0	0	0	// Kris
+	12	30	0	0	0	0	0	0	// Kris
+	12	31	0	0	0	0	0	0	// Kris
+end
+
+15
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	4	17	0	0	1	1	1	1	// Celestial Bow
+	0	17	0	0	1	1	1	1	// Dark Breaker
+	0	31	0	0	1	1	1	1	// Rune Blade
+	0	33	0	0	1	1	1	1	// Holy Storm Claws
+	5	17	0	0	1	1	1	1	// Ancient Stick
+	2	11	0	0	1	1	1	1	// Lord Scepter
+	5	9	0	0	1	1	1	1	// Dragon Soul Staff
+end
+
+16
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	7	17	0	0	0	1	1	1	// Dark Phoenix Helm
+	8	17	0	0	0	1	1	1	// Dark Phoenix Armor
+	9	17	0	0	0	1	1	1	// Dark Phoenix Pants
+	10	17	0	0	0	1	1	1	// Dark Phoenix Gloves
+	11	17	0	0	0	1	1	1	// Dark Phoenix Boots
+	7	18	0	0	0	1	1	1	// Grand Soul Helm
+	8	18	0	0	0	1	1	1	// Grand Soul Armor
+	9	18	0	0	0	1	1	1	// Grand Soul Pants
+	10	18	0	0	0	1	1	1	// Grand Soul Gloves
+	11	18	0	0	0	1	1	1	// Grand Soul Boots
+	7	60	0	0	0	1	1	1	// Storm Jahad Helm
+	8	60	0	0	0	1	1	1	// Storm Jahad Armor
+	9	60	0	0	0	1	1	1	// Storm Jahad Pants
+	11	60	0	0	0	1	1	1	// Storm Jahad Boots
+	8	20	0	0	0	1	1	1	// Thunder Hawk Armor
+	9	20	0	0	0	1	1	1	// Thunder Hawk Pants
+	10	20	0	0	0	1	1	1	// Thunder Hawk Gloves
+	11	20	0	0	0	1	1	1	// Thunder Hawk Boots
+	7	19	0	0	0	1	1	1	// Holy Spirit Helm
+	8	19	0	0	0	1	1	1	// Holy Spirit Armor
+	9	19	0	0	0	1	1	1	// Holy Spirit Pants
+	10	19	0	0	0	1	1	1	// Holy Spirit Gloves
+	11	19	0	0	0	1	1	1	// Holy Spirit Boots
+	7	42	0	0	0	1	1	1	// Demonic Helm
+	8	42	0	0	0	1	1	1	// Demonic Armor
+	9	42	0	0	0	1	1	1	// Demonic Pants
+	10	42	0	0	0	1	1	1	// Demonic Gloves
+	11	42	0	0	0	1	1	1	// Demonic Boots
+	7	27	0	0	0	1	1	1	// Dark Steel Mask
+	8	27	0	0	0	1	1	1	// Dark Steel Armor
+	9	27	0	0	0	1	1	1	// Dark Steel Pants
+	10	27	0	0	0	1	1	1	// Dark Steel Gloves
+	11	27	0	0	0	1	1	1	// Dark Steel Boots
+end
+
+17
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	12	3	0	0	0	1	1	2	// Wings of Spirit
+	12	4	0	0	0	1	1	2	// Wings of Soul
+	12	5	0	0	0	1	1	2	// Wings of Dragon
+	12	6	0	0	0	1	1	2	// Wings of Darkness
+	12	49	0	0	0	1	1	2	// Cape of Fighter
+	13	30	0	0	0	1	1	2	// Cape of Lord
+	12	42	0	0	0	1	1	2	// Wings of Despair
+end
+
+18
+//	Index	Item	MinLvl	MaxLvl	Skill	Luck	Opt	ExcOpt	Name
+	13	21	0	0	0	0	1	1	// Ring of Fire
+	13	22	0	0	0	0	1	1	// Ring of Earth
+	13	23	0	0	0	0	1	1	// Ring of Wind
+	13	24	0	0	0	0	1	1	// Ring of Magic
+	13	25	0	0	0	0	1	1	// Pendant of Ice
+	13	26	0	0	0	0	1	1	// Pendant of Wind
+	13	27	0	0	0	0	1	1	// Pendant of Water
+	13	28	0	0	0	0	1	1	// Pendant of Ability
+end

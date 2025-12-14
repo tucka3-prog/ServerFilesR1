@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igcn.mu
+// == (C) 2010-2016 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// What General Drop System is?
+// 	General Drop System rule is based on actual Monster Level (IGC_MonsterList.xml) and Item Drop Level (IGC_ItemList.xml).
+//	While Game Server starts or options are being reloaded it makes a pool of items by going trough all Monsters and assigns to them items of configured Item Drop Level matching Monster Level.
+//	Maximum Monster Level considered by general Drop System is 249, note it is possible to assign dedicated Item Bag to any monster ~ refer to ItemBagScript.lua)
+//
+// ### DropRate::Monster ### ~ defines Item Drop per Monster Level
+//	Level: Level of a Monster - maximum Monster Level considered in General Drop System, based on MonsterLevel/ItemDropLevel is 249
+//	MagicBook: Drop Rate of Magic Books, Items:
+//		Group: 15 ~ Indexes: 7-14, 16-19, 21, 23-24, 35, 44-48
+//		Group: 12 ~ Index: 11
+//	JewelOfBless: Drop Rate of Jewel of Bless
+//	JewelOfSoul: Drop Rate of Jewel of Soul
+//	JewelOfLife: Drop Rate of Jewel of Life
+//	JewelOfCreation: Drop Rate of Jewel of Creation
+//	JewelOfChaos: Drop Rate of Jewel of Chaos`
+//	Items: All other items that are enabled for General Drop System - to enable set Drop column to 1 in IGC_ItemList.xml
+//
+//~~ IMPORTANT: Total per row must be equal to 1.0000000 - representing 10000000/10000000, 1% = 0.0100000
+//
+// STRICTLY NO COMMENTS INSIDE TAGS
+-->
+
+<DropRate>
+	<Monster Level="0"   MagicBook="0.0000000" JewelOfBless="0.0000000" JewelOfSoul="0.0000000" JewelOfLife="0.0000000" JewelOfCreation="0.0000000" JewelOfChaos="0.0000000" Items="0.0000000" /> <!-- Total per row must be equal to 1.0000000 -->
+</DropRate>

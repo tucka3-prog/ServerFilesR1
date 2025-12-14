@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 
+// ============================================================
+// == INTERNATIONAL GAMING CENTER NETWORK
+// == www.igc-network.com
+// == (C) 2010-2015 IGC-Network (R)
+// ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// == File is a part of IGCN Group MuOnline Server files.
+// ============================================================
+//
+// ### ExpSystem ###
+//	CalcType: Defines a type of exp calculation to be used
+//		0: Static exp only
+//			~ NormalExp + EventExp + VipExp + MapBonusExp
+//			~ MasterExp + EventExp + VipExp + MapBonusExp
+//		1: Static + Dynamic
+//			~ NormalExp + DynamicExp + EventExp + VipExp + MapBonusExp
+//			~ MasterExp + DynamicExp + EventExp + VipExp + MapBonusExp
+//		2: Static * Dynamic
+//			~ NormalExp * DynamicExp + EventExp + VipExp + MapBonusExp
+//			~ MasterExp * DynamicExp + EventExp + VipExp + MapBonusExp
+//		3: Dynamic only
+//			~ DynamicExp + EventExp + VipExp + MapBonusExp
+//			~ DynamicExp + EventExp + VipExp + MapBonusExp
+//	DebugMode: If enables will display a log in Game Server, 0/1
+//
+// ### ExpSystem::StaticExp ###
+//	Normal: The normal experience multiplier, float 
+//	Master: The master experience multiplier, float
+//	Event: The event experience bonus, float
+//	Quest: The quest experience multiplier (quests received from Quests System), float
+//
+// ### ExpSystem::DynamicExpRangeList ###
+//	MinReset: Start range of resets count to apply the rule
+//	MaxReset: End range of resets count to apply the rule
+//	MinLevel: Start range of level to apply the rule
+//	MaxLevel: End range of level to apply the rule
+//	NormalExp: Regular experience multiplier
+//	MasterExp: Master experience multiplier
+//
+// ### PremiumExpRangeList::Range ### ~ exp percentage value added upon use of premium items
+//	MinExpPercent: Minimum range value of exp gain percentage 
+//	MaxExpPercent: Maximum range value of exp gain percentage 
+//	PremiumExpBonus: Percentage value of bonus to added, for unfinite value use MAX
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// Formula: GainExp = BaseExp * PremiumItemIncreaseValue / 100 * (100 + PremiumExpBonus) / 100
+// e.g. with Panda Pet, GainExp = 3380 * 150 / 100 * (100 + 10) / 100 = 55717
+// GainExp value is exp after all other bonuses explained in CalcType part above
+//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+// STRICTLY NO COMMENTS INSIDE TAGS
+//
+-->
+
+<ExpSystem CalcType="0" DebugMode="0">
+	<StaticExp Normal="10.0" Master="10.0" Event="0.0" Quest="10.0" />
+	
+	<DynamicExpRangeList> <!-- First rule match a player requirements will be applied, therefore order of entries matters -->
+		<Range MinReset="0" MaxReset="0" MinLevel="1" MaxLevel="50" NormalExp="1.0" MasterExp="1.0" />
+		<Range MinReset="0" MaxReset="0" MinLevel="51" MaxLevel="100" NormalExp="1.0" MasterExp="1.0" />
+		<Range MinReset="0" MaxReset="0" MinLevel="101" MaxLevel="200" NormalExp="1.0" MasterExp="1.0" />
+		<Range MinReset="0" MaxReset="0" MinLevel="201" MaxLevel="400" NormalExp="1.0" MasterExp="1.0" />
+		<Range MinReset="0" MaxReset="0" MinLevel="401" MaxLevel="550" NormalExp="1.0" MasterExp="1.0" />
+		<Range MinReset="0" MaxReset="0" MinLevel="551" MaxLevel="702" NormalExp="1.0" MasterExp="1.0" />
+	<!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+
+	</DynamicExpRangeList>
+	
+	<PremiumExpRangeList>
+	</PremiumExpRangeList>
+</ExpSystem>
