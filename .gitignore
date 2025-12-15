@@ -1,6 +1,6 @@
 *.log 
 **/*.log 
-"**/*.exe" 
-"*.exe" 
-"**/*.dmp" 
-"*.dmp" 
+**/*.exe
+*.exe 
+**/*.dmp 
+*.dmp 
